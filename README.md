@@ -44,6 +44,6 @@ This project was created to demonstrate skills in HTML, CSS, and JavaScript whil
 
 ## Image Credits
 
-Images used throughout this project are sourced from external photography websites and image providers. All images are used for educational and academic project purposes.
+Images used are sourced from external websites and are used for educational purposes.
 
 
