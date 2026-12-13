@@ -1,0 +1,145 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Miami | Tropical Trips</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Tropical Trips</h1>
+        <p>Discover Miami, Florida</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="miami.html">Miami</a>
+        <a href="maui.html">Maui</a>
+        <a href="nassau.html">Nassau</a>
+    </nav>
+
+
+    
+
+  <main>
+
+    <section class="miami-hero">
+    <h2>Escape to Miami</h2>
+    <p>Discover Miami's coastal charm, where turquoise waters meet glamorous city life.</p>
+    </section>
+
+
+    <h2>Exploring Miami</h2>
+    Choose how you want to enjoy your Miami getaway!
+    <section class="activities miami-page"></section>
+
+    <div class="interest-buttons">
+
+    <button onclick="filterActivities('all')">All Activities</button>
+    <button onclick="filterActivities('relaxation')">Relaxation</button>
+    <button onclick="filterActivities('adventure')">Adventure</button>
+    <button onclick="filterActivities('food')">Food & Dining</button>
+
+</div>
+
+    <div class="activity-container">
+
+    <div class="activity-card" data-category="relaxation">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600"
+             alt="Beautiful sandy beach">
+
+        <h3>Beach Day</h3>
+
+        <p>Relax on the beautiful sandy beaches of Miami.</p>
+
+        <button>Add to My Trip</button>
+    </div>
+
+    <div class="activity-card" data-category="relaxation">
+    <img src="https://www.miamibeachfl.gov/wp-content/uploads/2024/03/Parks-Gallery-4-SouthPointePark.jpeg"
+     alt="South Pointe Park Miami Beach">
+
+
+    <h3>South Pointe Park</h3>
+
+    <p>Relax on the beach, stroll beneath the palm trees, and enjoy beautiful ocean views.</p>
+
+    <button>Add to My Trip</button>
+</div>
+
+    <div class="activity-card" data-category="adventure">
+        
+    <img src="https://lirp.cdn-website.com/47c48b3b/dms3rep/multi/opt/miami-sightseeing-cruise-with-skyline-views-1920w.png"
+     alt="Boat cruise on Biscayne Bay in Miami">
+
+        <h3>Boat Adventures</h3>
+
+        <p>Explore Miami's coastline and enjoy the ocean.</p>
+
+        <button>Add to My Trip</button>
+    </div>
+    <div class="activity-card" data-category="adventure">
+    <img src="https://miamiwatersports.com/images/rider-photos/miami-watersports-parasailing-miami-03.jpg"
+         alt="Parasailing over Miami">
+
+    <h3>Parasailing Adventure</h3>
+
+    <p>Soar above Biscayne Bay and enjoy breathtaking views of Miami's coastline.</p>
+
+        <button>Add to My Trip</button>
+</div>
+
+       
+
+<div class="activity-card" data-category="food">
+    <img src="https://www.miamiandbeaches.com/getmedia/c51b2206-8615-4cf1-8e22-2a4cd197d93b/Sugar_small_table_view_1440x900.jpg?width=760"
+         alt="Sugar Rooftop Miami">
+
+    <h3>Sugar Rooftop</h3>
+    <p>Enjoy a lush rooftop garden, beautiful skyline views, and an unforgettable Miami atmosphere.</p>
+
+
+    <button>Add to My Trip</button>
+</div>
+
+<div class="activity-card" data-category="food">
+    <img src="https://aws-tiqets-cdn.imgix.net/images/content/a3922419734e4ce89fae2f9fe2a84784.jpg?auto=format%2Ccompress&fit=crop&q=70&s=574da4c4afe4884069e70f47b58c0544&w=800"
+         alt="Museum of Ice Cream Miami">
+
+    <h3>Museum of Ice Cream</h3>
+    <p>Explore colorful rooms, playful exhibits, and delicious ice cream treats.</p>
+
+    <button>Add to My Trip</button>
+</div>
+
+    </div>
+    <div class="my-trip">
+
+    <h2>My Miami Trip</h2>
+
+    <p>Your selected activities will appear here.</p>
+
+    <ul id="trip-list">
+    </ul>
+    <button id="clear-trip">Clear My Trip</button>
+
+</div>
+
+<button id="print-trip" class="print-button" title="Print My Itinerary">
+    🖨️
+</button>
+<div id="full-itinerary" class="full-itinerary" style="display: none;">
+    <h2>My Miami Getaway</h2>
+    <p>Here is your personalized vacation itinerary!</p>
+    <ul id="full-trip-list"></ul>
+</div>
+</div>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Maui | Tropical Trips</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Tropical Trips</h1>
+        <p>Discover Maui, Hawaii</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="miami.html">Miami</a>
+        <a href="maui.html">Maui</a>
+        <a href="nassau.html">Nassau</a>
+    </nav>
+
+
+<main>
+
+    <section class="maui-hero">
+    <h2>Escape to Maui</h2>
+    <p>Discover island beauty, ocean adventures, and unforgettable experiences.</p>
+    </section>
+
+    
+    <h2>Explore Maui</h2>
+   Choose how you want to enjoy your Hawaiian getaway!
+
+    <section class="activities maui-page">
+
+        <div class="interest-buttons">
+    <button onclick="filterActivities('all')">All Activities</button>
+    <button onclick="filterActivities('relaxation')">Relaxation</button>
+    <button onclick="filterActivities('adventure')">Adventure</button>
+    <button onclick="filterActivities('food')">Food & Dining</button>
+</div>
+
+
+        <div class="activity-container">
+
+           <div class="activity-card" data-category="relaxation">
+
+    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600"
+         alt="Beautiful tropical beach">
+
+    <h3>Kāʻanapali Beach</h3>
+
+    <p>Spend a relaxing day on Maui's beautiful golden-sand beach with clear blue ocean views.</p>
+
+
+    <button>Add to My Trip</button>
+
+        </div>
+
+        <div class="activity-card" data-category="relaxation">
+
+    <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?w=600"
+         alt="Peaceful tropical ocean">
+
+    <h3>Wailea Beach</h3>
+
+    <p>Unwind along Maui's beautiful coastline, enjoy the sunshine, and take in the peaceful ocean scenery.</p>
+
+
+    <button>Add to My Trip</button>
+
+</div>
+
+    <div class="activity-card" data-category="adventure">
+
+    <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=600"
+         alt="Snorkeling in clear blue ocean water">
+
+    <h3>Molokini Crater Snorkeling</h3>
+
+    <p>Explore Maui's famous volcanic crater and discover beautiful underwater marine life.</p>
+
+    <button>Add to My Trip</button>
+
+</div>
+
+<div class="activity-card" data-category="adventure">
+
+    <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=600"
+         alt="Lush tropical nature scenery">
+
+    <h3>Road to Hāna Adventure</h3>
+
+    <p>Discover lush rainforests, breathtaking waterfalls, scenic coastal views, and unforgettable island landscapes.</p>
+
+
+    <button>Add to My Trip</button>
+
+</div>
+
+
+<div class="activity-card" data-category="food">
+
+    <img src="https://s3.amazonaws.com/cloud-dev.spokincontent.com/assets/Bk3BqcGwS/SkxhHccMvH.png"
+         alt="Colorful Ululani's Hawaiian shave ice">
+
+    <h3>Ululani's Hawaiian Shave Ice</h3>
+
+    <p>Cool off with colorful Hawaiian shave ice, tropical flavors, and delicious island-inspired toppings.</p>
+
+     <button>Add to My Trip</button>
+
+</div>
+
+
+<div class="activity-card" data-category="food">
+
+    <img src="https://www.handcraftedrestaurants.com/img/02-MPK-Wailea-2.jpg"
+         alt="Monkeypod Kitchen restaurant in Wailea Maui">
+
+    <h3>Monkeypod Kitchen</h3>
+
+    <p>Enjoy island-inspired food, a beautiful open-air atmosphere, and a memorable Hawaiian dining experience.</p>
+
+
+    <button>Add to My Trip</button>
+
+</div>
+
+
+
+
+</div>
+        <div class="my-trip">
+
+            <h2>My Maui Trip</h2>
+            <p>Your selected activities will appear here.</p>
+
+            <ul id="trip-list"></ul>
+
+            <button id="clear-trip">Clear My Trip</button>
+
+        </div>
+
+
+        <div class="trip-actions">
+    <button id="print-trip" class="print-button" title="Print My Itinerary">
+        🖨️
+    </button>
+</div>
+
+
+
+
+
+
+
+
+
+</main>
+
+<script src="maui.js"></script>
+</body>
+</html>
+

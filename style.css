@@ -1,0 +1,593 @@
+
+/* General website styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f8fa;
+    color: #304b60;
+}
+
+/* Website heading */
+header {
+    background-color: #dcebf2;
+    color: #1ec6eb;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+    letter-spacing: 2px;
+    color: #070707;
+}
+
+/* Navigation menu */
+nav {
+    background-color: #245775;
+    text-align: center;
+    padding: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 22px;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+/* Navigation hover effect */
+nav a:hover {
+    color: #f056f8;
+}
+
+/* Hero image section */
+.hero {
+    background-image: url("https://images.unsplash.com/photo-1724598674807-6acb225b98f2?auto=format&fit=crop&fm=jpg&q=80&w=2000");
+    background-size: cover;
+    background-position: center;
+    min-height: 350px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 30px 20px;
+    color: rgb(61, 172, 90);
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.hero h2 {
+    color: rgb(19, 19, 19);
+    font-size: 36px;
+    text-shadow: 9px 9px 5px #ecf0f2;
+}
+
+/* Main content */
+main {
+    text-align: center;
+    padding: 65px 20px;
+}
+
+main h2 {
+    font-size: 30px;
+    color: #1ec6eb;
+    margin-bottom: 15px;
+    font-variant: small-caps;
+}
+
+main p {
+    font-size: 16px;
+    color: #64869c;
+    line-height: 1.6;
+  
+}
+
+
+/* Destination section */
+.destinations {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+/* Individual destination cards */
+.destination-card {
+    background-color: white;
+    width: 260px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(36, 87, 117, 0.10);
+    text-align: center;
+}
+
+.destination-card h3 {
+    color: #1ec6eb;
+    font-size: 22px;
+}
+
+.destination-card p {
+    color: #64869c;
+    line-height: 1.6;
+}
+
+/* Destination buttons */
+.destination-card button {
+    background-color: #4890b9;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.destination-card button:hover {
+    background-color: #ed43fd;
+}
+/* Destination images */
+.destination-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* Mobile phone layout */
+@media screen and (max-width: 600px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+        font-size: 14px;
+    }
+
+    main {
+        padding: 35px 15px;
+    }
+
+    main h2 {
+        font-size: 25px;
+    }
+
+    .destinations {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .destination-card {
+        width: 85%;
+    }
+}
+
+/* Vacation interest section */
+.interests {
+    text-align: center;
+    margin: 50px 0;
+}
+
+.interests h3 {
+    color: #245775;
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+/* Interest buttons */
+.interest-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 25px auto 35px;
+}
+
+.interest-buttons button {
+    background-color: #245775;
+    color: white;
+    border: 2px solid #245775;
+    padding: 12px 24px;
+    border-radius: 25px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.interest-buttons button:hover {
+    background-color: #e031fb;
+    border-color: #1ec6eb;
+    color: white;
+}
+
+/* Miami destination hero */
+.miami-hero {
+    background-image: url("https://images.unsplash.com/photo-1535498730771-e735b998cd64?w=1600");
+    background-size: cover;
+    background-position: center;
+    min-height: 350px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 30px 20px;
+    color: white;
+}
+
+.miami-hero h2 {
+    color: white;
+    font-size: 38px;
+    text-shadow: 2px 2px 5px #244e68;
+}
+
+.miami-hero p {
+    color: white;
+    font-size: 18px;
+    text-shadow: 2px 2px 5px #244e68;
+}
+
+.explore-button {
+    display: inline-block;
+    background-color: #245775;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+}
+
+.explore-button:hover {
+    background-color: #ac23cb;
+}
+
+
+/* Activity section */
+.activities {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.activities h2 {
+    color: #245775;
+    font-size: 30px;
+}
+
+.activity-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.activity-card {
+    background-color: white;
+    width: 280px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(36, 87, 117, 0.10);
+}
+
+.activity-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.activity-card h3 {
+    color: #245775;
+}
+
+.activity-card p {
+    color: #64869c;
+    line-height: 1.6;
+}
+
+.activity-card button {
+    background-color: #245775;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+/* My Trip section */
+.my-trip {
+    background-color: #eaf4f9;
+    max-width: 600px;
+    margin: 50px auto 0;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.my-trip h2 {
+    color: #245775;
+}
+
+.my-trip p {
+    color: #189fed;
+}
+
+.my-trip ul {
+    list-style: none;
+    padding: 0;
+}
+
+.my-trip li {
+    background-color: white;
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 6px;
+    color: #245775;
+}
+
+/* Remove button in My Trip */
+.my-trip li button {
+    background-color: #eff2f4;
+    color: rgb(12, 13, 13);
+    border: none;
+    padding: 2px 2px;
+    border-radius: 5px;
+    margin-left: 15px;
+    cursor: pointer;
+}
+
+.my-trip li button:hover {
+    background-color: #dc67e2;
+}
+
+/* Clear My Trip button */
+#clear-trip {
+    background-color: #245775;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#clear-trip:hover {
+    background-color: #dc67e2;
+}
+
+
+
+/* Nassau destination hero */
+.nassau-hero {
+    background-image: url("https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=1600");
+    background-size: cover;
+    background-position: center;
+    min-height: 350px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 30px 20px;
+    color: white;
+}
+
+.nassau-hero h2 {
+    color: white;
+    font-size: 38px;
+    text-shadow: 2px 2px 5px #244e68;
+}
+
+.nassau-hero p {
+    color: white;
+    font-size: 18px;
+    text-shadow: 2px 2px 5px #244e68;
+}
+
+
+/* Nassau activity card layout */
+.activity-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.activity-card {
+    background-color: white;
+    box-sizing: border-box;
+    width: 280px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(36, 87, 117, 0.10);
+    text-align: center;
+}
+
+.activity-card img {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* Keep My Trip below the cards */
+.my-trip {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 600px;
+    margin: 50px auto 0;
+}
+
+/* Nassau activity cards in horizontal rows */
+.nassau-page .activity-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.nassau-page .activity-card {
+    width: 280px;
+}
+
+.maui-hero h2,
+.nassau-hero h2 {
+    color: white;
+    font-size: 38px;
+    text-shadow: 2px 2px 5px #244e68;
+}
+
+.maui-hero p,
+.nassau-hero p {
+    color: white;
+    font-size: 18px;
+    text-shadow: 2px 2px 5px #244e68;
+}
+
+/* Maui destination hero */
+.maui-hero {
+    background-image: url("https://images.unsplash.com/photo-1542259009477-d625272157b7?w=1600");
+    background-size: cover;
+    background-position: center;
+    min-height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 20px;
+    color: white;
+}
+
+.maui-hero h2 {
+    color: white;
+    font-size: 38px;
+    text-shadow: 2px 2px 5px #244e68;
+}
+
+.maui-hero p {
+    color: white;
+    font-size: 18px;
+    text-shadow: 2px 2px 5px #244e68;
+}
+
+.print-button {
+    background-color: #168ca5;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.print-button:hover {
+    background-color: #0d657a;
+    transform: scale(1.08);
+}
+
+/* Printable Vacation Itinerary */
+@media print {
+
+    @page {
+        size: letter;
+        margin: 0.5in;
+    }
+
+    body {
+        background: white !important;
+        font-family: Arial, sans-serif;
+    }
+
+    body * {
+        visibility: hidden;
+    }
+
+    .my-trip,
+    .my-trip * {
+        visibility: visible;
+    }
+
+    .my-trip {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        box-sizing: border-box;
+        background: white !important;
+        border: none;
+        box-shadow: none;
+        padding: 20px;
+        color: #244e68;
+    }
+
+    .my-trip h2 {
+        text-align: center;
+        font-size: 30px;
+        color: #168ca5;
+        margin-bottom: 10px;
+    }
+
+    .my-trip ul {
+        padding-left: 30px;
+        margin-top: 25px;
+    }
+
+    .my-trip li {
+        background: none !important;
+        border: none !important;
+        border-bottom: 1px solid #d5e9ee !important;
+        border-radius: 0;
+        padding: 12px 5px;
+        margin-bottom: 5px;
+        font-size: 16px;
+        color: #e71cea;
+        list-style-type: disc;
+        page-break-inside: avoid;
+    }
+
+    .my-trip button,
+    .trip-actions {
+        display: none !important;
+    }
+}
+
+.my-trip h2 {
+    text-align: center;
+    font-size: 30px;
+    color: #168ca5;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+}
+
+.my-trip h2::after {
+    content: "☀  YOUR LITTLE TROPICAL ESCAPE  ☀";
+    display: block;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #e49b70;
+    margin-top: 12px;
+}
