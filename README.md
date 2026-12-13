@@ -31,7 +31,7 @@ Visitors can browse activities, discover beaches, adventures, and dining experie
 2. Choose a destination: Miami, Maui, or Nassau.
 3. Browse activities by category.
 4. Click "Add to My Trip" to build your itinerary.
-5. Remove activities or clear your itinerary as needed.
+5. Remove activities or clear your itinerary.
 6. Click the printer icon to print your vacation itinerary.
 
 ## Live Website
@@ -40,7 +40,7 @@ Visit Tropical Trips: [View the Live Website](https://cortneyck.github.io/tropic
 
 ## Project Goals
 
-This project was created to demonstrate skills in HTML, CSS, and JavaScript while building an interactive, responsive website. It combines vacation planning and travel inspiration.
+This project was created to demonstrate skills in HTML, CSS, and JavaScript while building an interactive website. It combines vacation planning and travel inspiration.
 
 ## Image Credits
 
