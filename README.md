@@ -38,6 +38,11 @@ Visitors can browse activities, discover beaches, adventures, and dining experie
 
 Visit Tropical Trips: [View the Live Website](https://cortneyck.github.io/tropical-trips/index.html)
 
+## Video Demo
+
+Watch the live demo here: [Watch the Project Demo on YouTube](https://www.youtube.com/watch?v=3t1r0giMOjk)
+
+
 ## Project Goals
 
 This project was created to demonstrate skills in HTML, CSS, and JavaScript while building an interactive website. It combines vacation planning and travel inspiration.
