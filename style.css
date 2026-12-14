@@ -1,5 +1,4 @@
-
-/* General website styling */
+/* Website styling */
 body {
     margin: 0;
     font-family: Arial, sans-serif;
@@ -590,4 +589,10 @@ main p {
     letter-spacing: 3px;
     color: #e49b70;
     margin-top: 12px;
+}
+
+button:focus,
+a:focus {
+    outline: 3px solid #f0a36d;
+    outline-offset: 3px;
 }
